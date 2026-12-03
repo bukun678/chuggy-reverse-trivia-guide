@@ -9,6 +9,7 @@
 ## Quick Links
 
 - **Play in Browser (Free, No Sign-Up):** [https://chuggy.org/](https://chuggy.org/)
+- **Untimed Practice Mode (49 Stations):** [https://chuggy.org/practice](https://chuggy.org/practice)
 - **Standalone Game View:** [https://chuggy.org/embed/chuggy](https://chuggy.org/embed/chuggy)
 - **Sleeper Coal Mode & Practice Guide:** [https://chuggy.org/sleeper](https://chuggy.org/sleeper)
 - **Carriage Scoring & Question Rules:** [https://chuggy.org/tips](https://chuggy.org/tips)
@@ -44,7 +45,7 @@
 
 - **Day Return (Daily 7 Stations):** Same global daily lineup for everyone (4,900 m standard summit, up to 5,200 m with Terminus Link).
 - **Sleeper (Endless Coal Survival):** Start with 3 coal in the firebox. Rare questions refuel coal; obvious answers or timeouts burn it until the fire goes out.
-- **Untimed Practice:** Explore curated stations at your own pace with zero departure clock and private local tracking.
+- **[Untimed Practice](https://chuggy.org/practice):** Explore all 49 curated stations at your own pace with zero departure clock and private local tracking.
 
 ---
 
